@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.codebuddy/
+static-space/node_modules/
+static-space/lib/
+static-space/src/
+static-space/package.json
+static-space/package-lock.json
